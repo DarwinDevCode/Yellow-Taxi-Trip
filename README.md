@@ -26,7 +26,7 @@ TaxiFlow es un sistema web moderno para gestionar y analizar información operac
 - **Pydantic** 2.5.2 - Validación de datos
 
 ### Base de Datos
-- **PostgreSQL** 15 - Base de datos relacional
+- **MongoDB** - Base de datos No relacional
 
 ### Frontend
 - **Jinja2** - Motor de templates
